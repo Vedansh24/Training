@@ -4,7 +4,7 @@
   "main": "Async_callback.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon --exec babel-node"
+    "dev": "node init && nodemon --exec babel-node"
   },
   "author": "",
   "license": "ISC",
